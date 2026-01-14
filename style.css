@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+}
+
+body{
+    background-color: darkred; 
+}
+
+header {
+    position: fixed;
+    padding: 10px 0;
+    width: 100vw;
+    color: rgb(128, 0, 128);
+    background-color: rgba(26, 0, 50, 0.8);
+
+    nav {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+         a {
+            font-family: Spirax;
+            font-size: 3em;
+            text-decoration: none;
+            color: ghostwhite
+        }
+    }
+}
+
+section {
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 20px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h2 {
+    font-family: Spirax;
+    font-size: 8em;
+    color: darkred;
+    margin-bottom: 5%;
+
+}
+
+.text-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 10vh;
+}
+
+p {
+    width: fit-content;
+    color: ghostwhite;
+    background-color: rgba(139, 0, 0, 0.7);
+    padding: 5px;
+}
+
+#hot{
+    background-image: url("./images/hot.jpg");
+}
+
+#juicy{
+    background-image: url("./images/juicy.jpg");
+}
+
+#cosy{
+    background-image: url("./images/cosy.jpg");
+    margin: 0;
+}
+
